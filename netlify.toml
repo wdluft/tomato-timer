@@ -1,0 +1,3 @@
+# Gatsby 5 / Vite need a modern Node; older Netlify site settings default to Node 12
+[build.environment]
+  NODE_VERSION = "22"
